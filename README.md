@@ -1,3 +1,4 @@
+
 # Capstone 3: Material supply and production planning that reacts to change
 
 You are building an AI-assisted planning system for **Kenari Electronics Sdn Bhd**, a fictional contract maker of electronic products (SMT boards, controllers, power modules, meters). There is **no legacy system**: you get a simulator with an API, a few data files and a stream of messages, like a real planning office.
@@ -126,3 +127,7 @@ python app/server.py            # http://localhost:8090
 python baseline_client.py       # in another terminal
 ```
 or `docker compose up --build`.
+=======
+# factory-simulation-ai
+n AI-powered factory simulation decision-support system using Python, Streamlit, Flask, and intelligent production and procurement planning.
+
